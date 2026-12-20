@@ -1,0 +1,8 @@
+require("config.keybinds")
+require("config.lazy")
+require("config.options")
+require("config.autocmds")
+require("mini.surround").setup()
+require("mini.pairs").setup()
+require("mini.ai").setup()
+require('lualine').setup()
