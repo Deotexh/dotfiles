@@ -1,0 +1,8 @@
+nrmpy () {
+	echo "\033[1;38;2;147;117;42m ===Flake8=== \033[0m"
+	find . -type f -name "*.py" -exec python3 -m flake8 {} +
+	echo "\n\033[1;38;2;147;117;42m ===MyPy=== \033[0m"
+	find . -type f -name "*.py" -exec python3 -m mypy --strict {} +
+}
+
+alias nvimconf="(cd ~/.config/nvim && nvim .)"
